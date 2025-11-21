@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0 maximum-scale=1.0, user-scalable=no">
+    <link rel="stylesheet" href="app.css">
+    <!-- Js link -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <!-- Js icon -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- googlefont -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
+        rel="stylesheet">
+        <!-- AOS  -->
+        <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <title>Gym & fitness</title>
+
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark text-uppercase sticky-top shadow-lg">
+        <div class="container">
+            <a href="" class="navbar-brand">Gym & Fitness</a>
+
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse py-3" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item mx-1 ">
+                        <a href="#about" class="nav-link">About</a>
+                    </li>
+                    <li class="nav-item mx-1">
+                        <a href="#service" class="nav-link">Service</a>
+                    </li>
+                    <li class="nav-item mx-1">
+                        <a href="#plan" class="nav-link">Plan</a>
+                    </li>
+                    <li class="nav-item mx-1">
+                        <a href="#textimonial" class="nav-link">Testimonial</a>
+                    </li>
+                    <li class="nav-item mx-1">
+                        <a href="#news" class="nav-link">News</a>
+                    </li>
+                    <li class="nav-item mx-1">
+                        <a href="#faq" class="nav-link">FAQ</a>
+                    </li>
+                    <li class="nav-item mx-1">
+                        <a href="#contact" class="nav-link">Contact</a>
+                    </li>
+                </ul>
+                <ul class="navbar-nav">
+                    <li class="nav-item mx-1">
+                        <a href="#loginOffcanvas"  data-bs-toggle="offcanvas"  class="nav-link">Sign In</a>
+                    </li>
+                    <li class="nav-item mx-1">
+                        <a href="#registerOffcanvas"  data-bs-toggle="offcanvas" class="nav-link">Register</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header id="header" class="header">
+        <video src="images/v1.mp4" autoplay loop muted></video>
+        <div class="overlay"></div>
+        <div class="container py-5">
+            <div class="move">
+                <h1 class="text-white" style="font-size: 5rem;" data-aos="fade-left" data-aos-duration="2000">Be FITNESS</h1>
+                <h3 class="text-white" style="font-size: 3rem;" data-aos="fade-right" data-aos-duration="2000">& BE STRONG</h3>
+                <p class="text-white" style="max-width: 500px;" data-aos="fade-left" data-aos-duration="2000">Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                    Voluptatibus, ratione. Non exercitationem assumenda sed? Quis provident, quisquam qui possimus animi
+                    doloremque officiis. Consectetur consequatur totam suscipit labore, a accusantium dolorum?</p>
+                <a class="btn btn-danger" href="#registerOffcanvas"  data-bs-toggle="offcanvas" data-aos="fade-right" data-aos-duration="2000">Join US</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="container p-5">
+        <div class="sub-heading" data-aos="fade-left">ABOUT US</div>
+        <div class="main-heading" data-aos="fade-right">Who We Are</div>
+        <div class="heading-line" data-aos="fade-left"></div>
+        <div class="row align-items-center">
+            <div class="col-md-6" data-aos="fade-right">
+                <p class="text-white">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sit laboriosam veritatis
+                    ab explicabo. Iusto rerum quisquam praesentium explicabo cupiditate sapiente aut eaque, vitae modi
+                    ad, qui earum porro. Iure, repudiandae.</p>
+                <p class="text-white">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sit laboriosam veritatis
+                    ab explicabo. Iusto rerum quisquam praesentium explicabo cupiditate sapiente aut eaque, vitae modi
+                    ad, qui earum porro. Iure, repudiandae.</p>
+            </div>
+            <div class="col-md-6 " data-aos="fade-left">
+                <img src="images/1.webp" alt="" class="img-fluid rounder1">
+            </div>
+        </div>
+    </section>
+
+    <section id="service" class="container p-5">
+        <div class="sub-heading" data-aos="fade-left">OUR SERVICES</div>
+        <div class="main-heading" data-aos="fade-right">What We Offer</div>
+        <div class="heading-line" data-aos="fade-left"></div>
+
+        <div class="row">
+            <div class="col-md-5 " data-aos="fade-right">
+                <img src="images/13 (2).png" alt="" style="max-height: 500px;" class="main-img img-fluid ps-lg-0 ps-5">
+            </div>
+            <div class="col md 7">
+
+                <div class="card service-card overflow-hidden bg-dark my-2 p-3" data-aos="fade-left">
+                    <div class="row">
+                        <div class="col-md-7 text-center text-white">
+                            <h5 class="p-2">Retail Merchhandise</h5>
+                            <p style="font-size: 0.9rem;" class="p-1">Lorem ipsum dolor, sit amet consectetur
+                                adipisicing elit. Unde, tempore repellendus quos repudiandae ratione error facilis
+                                autem, voluptas quod beatae rerum odio similique deserunt, fugiat quidem.</p>
+                        </div>
+                        <div class="col-md-5" >
+                            <img src="images/5.jpg" alt="" class="border border-danger">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card service-card overflow-hidden bg-dark my-2 p-3" data-aos="fade-left">
+                    <div class="row">
+                        <div class="col-md-7 text-center text-white">
+                            <h5 class="p-2">Online Personal Training</h5>
+                            <p style="font-size: 0.9rem;" class="p-1">Lorem ipsum dolor, sit amet consectetur
+                                adipisicing elit. Unde, tempore repellendus quos repudiandae ratione error facilis
+                                autem, voluptas quod beatae rerum odio similique deserunt, fugiat quidem.</p>
+                        </div>
+                        <div class="col-md-5">
+                            <img src="images/2.jpg" alt="" class="border border-danger">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card service-card overflow-hidden bg-dark my-2 p-3" data-aos="fade-left">
+                    <div class="row">
+                        <div class="col-md-7 text-center text-white">
+                            <h5 class="p-2">Personal Training</h5>
+                            <p style="font-size: 0.9rem;" class="p-1">Lorem ipsum dolor, sit amet consectetur
+                                adipisicing elit. Unde, tempore repellendus quos repudiandae ratione error facilis
+                                autem, voluptas quod beatae rerum odio similique deserunt, fugiat quidem.</p>
+                        </div>
+                        <div class="col-md-5">
+                            <img src="images/3.jpg" alt="" class="border border-danger">
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="plan" class="container p-5">
+        <div class="sub-heading" data-aos="fade-right">PRICING TABLE</div>
+        <div class="main-heading" data-aos="fade-left">Membership Plan</div>
+        <div class="heading-line" data-aos="fade-right"></div>
+        <div class="row align-items-center">
+            <div class="col-md-6 col-lg-4" data-aos="fade-right">
+                <div class="card text-center bg-dark text-light border-0">
+                    <div class="card-header ">
+                        <h4>$<span class="fs-1">10</span>/days</h4>
+                    </div>
+                    <div class="alert bg-warning rounded-0">One Day Training</div>
+                    <div class="card-body">
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item bg-transparent text-white my-2 border-bottom ">Lorem ipsum dolor
+                                sit amet.</li>
+                            <li class="list-group-item bg-transparent text-white my-2 border-bottom">Lorem ipsum dolor
+                                sit amet.</li>
+                            <li class="list-group-item bg-transparent text-white my-2 border-bottom">Lorem ipsum dolor
+                                sit amet.</li>
+                            <li class="list-group-item bg-transparent text-white my-2 border-bottom">Lorem ipsum dolor
+                                sit amet.</li>
+                            <li class="list-group-item bg-transparent text-white my-2 border-bottom">Lorem ipsum dolor
+                                sit amet.</li>
+                            <li class="list-group-item bg-transparent text-white my-2 border-bottom">Lorem ipsum dolor
+                                sit amet.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4" data-aos="zoom-in">
+                <div class="card text-center bg-dark text-light border border-2 border-danger plan-2-card">
+                    <div class="card-header ">
+                        <h4>$<span class="fs-1">79</span>/month</h4>
+                    </div>
+                    <div class="alert bg-danger rounded-0">12 Month Membership</div>
+                    <div class="recommended">Recommended</div>
+                    <div class="card-body">
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item bg-transparent text-white my-2 border-bottom ">Lorem ipsum dolor
+                                sit amet.</li>
+                            <li class="list-group-item bg-transparent text-white my-2 border-bottom">Lorem ipsum dolor
+                                sit amet.</li>
+                            <li class="list-group-item bg-transparent text-white my-2 border-bottom">Lorem ipsum dolor
+                                sit amet.</li>
+                            <li class="list-group-item bg-transparent text-white my-2 border-bottom">Lorem ipsum dolor
+                                sit amet.</li>
+                            <li class="list-group-item bg-transparent text-white my-2 border-bottom">Lorem ipsum dolor
+                                sit amet.</li>
+                            <li class="list-group-item bg-transparent text-white my-2 border-bottom">Lorem ipsum dolor
+                                sit amet.</li>
+                            <li class="list-group-item bg-transparent text-white my-2 ">
+                                <a class="btn btn-danger" href="#registerOffcanvas"  data-bs-toggle="offcanvas">Sign Up Now</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4" data-aos="fade-left">
+                <div class="card text-center bg-dark text-light border-0">
+                    <div class="card-header ">
+                        <h4>$<span class="fs-1">99</span>/month</h4>
+                    </div>
+                    <div class="alert bg-warning rounded-0">Month Payment</div>
+                    <div class="card-body">
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item bg-transparent text-white my-2 border-bottom ">Lorem ipsum dolor
+                                sit amet.</li>
+                            <li class="list-group-item bg-transparent text-white my-2 border-bottom">Lorem ipsum dolor
+                                sit amet.</li>
+                            <li class="list-group-item bg-transparent text-white my-2 border-bottom">Lorem ipsum dolor
+                                sit amet.</li>
+                            <li class="list-group-item bg-transparent text-white my-2 border-bottom">Lorem ipsum dolor
+                                sit amet.</li>
+                            <li class="list-group-item bg-transparent text-white my-2 border-bottom">Lorem ipsum dolor
+                                sit amet.</li>
+                            <li class="list-group-item bg-transparent text-white my-2 border-bottom">Lorem ipsum dolor
+                                sit amet.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="textimonial" class="container p-5">
+        <div class="sub-heading" data-aos="fade-right">TESTIMONIAL</div>
+        <div class="main-heading" data-aos="fade-left">What Our Clients Say</div>
+        <div class="heading-line" data-aos="fade-right"></div>
+
+        <div id="carouselExampleIndicators" class="carousel slide">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+                    aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+                    aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner">
+
+                <div class="carousel-item active" data-bs-interval="1000">
+                    <div class="row gy-2">
+                        <div class="col-lg-6" data-aos="fade-right">
+                            <div class="card overflow-hidden border-0">
+                                <div class="row bg-dark">
+                                    <div class="col-sm-7 py-3 px-4">
+                                        <h4 class="text-light">Emma</h4>
+                                        <h6 class="text-warning">CLIENT</h6>
+                                        <p class="text-white">Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+                                            Esse, assumenda labore provident repellat, nobis, architecto obcaecati nemo
+                                            .</p>
+                                        <div class="text-warning">
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-5">
+                                        <img src="images/14.jpg" alt="" class="img-fluid"
+                                            style="width: 100%; height: 100%;">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-6" data-aos="fade-left">
+                            <div class="card border-0 overflow-hidden">
+                                <div class="row bg-dark">
+                                    <div class="col-sm-7 py-3 px-4">
+                                        <h4 class="text-light">Sara</h4>
+                                        <h6 class="text-warning">CLIENT</h6>
+                                        <p class="text-white">Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+                                            Esse, assumenda labore provident repellat, nobis, architecto obcaecati nemo
+                                            .</p>
+                                        <div class="text-warning">
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-5">
+                                        <img src="images/15.jpg" alt="" class="img-fluid"
+                                            style="width: 100%; height: 100%;">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="carousel-item" data-bs-interval="1000">
+                    <div class="row gy-2">
+                        <div class="col-lg-6" data-aos="fade-right">
+                            <div class="card overflow-hidden border-0">
+                                <div class="row bg-dark">
+                                    <div class="col-sm-7 py-3 px-4">
+                                        <h4 class="text-light">Jenifena</h4>
+                                        <h6 class="text-warning">CLIENT</h6>
+                                        <p class="text-white">Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+                                            Esse, assumenda labore provident repellat, nobis, architecto obcaecati nemo
+                                            .</p>
+                                        <div class="text-warning">
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-5">
+                                        <img src="images/16.jpg" alt="" class="img-fluid"
+                                            style="width: 100%; height: 100%;">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-6" data-aos="fade-left">
+                            <div class="card border-0 overflow-hidden">
+                                <div class="row bg-dark">
+                                    <div class="col-sm-7 py-3 px-4">
+                                        <h4 class="text-light">Kella</h4>
+                                        <h6 class="text-warning">CLIENT</h6>
+                                        <p class="text-white">Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+                                            Esse, assumenda labore provident repellat, nobis, architecto obcaecati nemo
+                                            .</p>
+                                        <div class="text-warning">
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-5">
+                                        <img src="images/17.jpg" alt="" class="img-fluid"
+                                            style="width: 100%; height: 100%;">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="carousel-item" data-bs-interval="1000">
+                    <div class="row gy-2">
+                        <div class="col-lg-6" data-aos="fade-right">
+                            <div class="card overflow-hidden border-0">
+                                <div class="row bg-dark">
+                                    <div class="col-sm-7 py-3 px-4">
+                                        <h4 class="text-light">Jenvi</h4>
+                                        <h6 class="text-warning">CLIENT</h6>
+                                        <p class="text-white">Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+                                            Esse, assumenda labore provident repellat, nobis, architecto obcaecati nemo
+                                            .</p>
+                                        <div class="text-warning">
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-5">
+                                        <img src="images/15.jpg" alt="" class="img-fluid"
+                                            style="width: 100%; height: 100%;">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-6" data-aos="fade-left">
+                            <div class="card border-0 overflow-hidden bg-dark">
+                                <div class="row bg-dark">
+                                    <div class="col-sm-7 py-3 px-4">
+                                        <h4 class="text-light">Ester</h4>
+                                        <h6 class="text-warning">CLIENT</h6>
+                                        <p class="text-white">Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+                                            Esse, assumenda labore provident repellat, nobis, architecto obcaecati nemo
+                                            .</p>
+                                        <div class="text-warning">
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-5">
+                                        <img src="images/17.jpg" alt="" class="img-fluid"
+                                            style="width: 100%; height: 100%;">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+
+            </div>
+    </section>
+
+    <section id="news" class="container p-5">
+        <div class="sub-heading" data-aos="fade-right">RECENT BLOGS</div>
+        <div class="main-heading" data-aos="fade-left">Our latest New</div>
+        <div class="heading-line" data-aos="fade-right"></div>
+
+        <div class="row gy-2">
+            <div class="col-md-6 col-lg-4" data-aos="fade-right">
+                <div class="card bg-dark text-white">
+                    <div class="card-header">
+                        <img src="images/6.jpg" alt="">
+                    </div>
+                    <div class="card-body">
+                        <h6 class="text-warning">BLOG CATEGORY ONE</h6>
+                        <h5>How To Fix Your Body</h5>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequuntur rerum fuga expedita
+                            repudiandae eius quis illum, architecto fugit. Suscipit officia fugiat odit quia vel
+                            explicabo vero, aut amet cumque veritatis?</p>
+                        <div>
+                            <span><i class="bi bi-stopwatch"></i>13m | Sara </span>
+                            <span class="float-end"><i class="bi bi-chat"></i> 52</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4" data-aos="zoom-in">
+                <div class="card bg-dark text-white">
+                    <div class="card-header">
+                        <img src="images/18.jpg" alt="">
+                    </div>
+                    <div class="card-body">
+                        <h6 class="text-warning">BLOG CATEGORY TWO</h6>
+                        <h5>Be Working Out Daily</h5>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequuntur rerum fuga expedita
+                            repudiandae eius quis illum, architecto fugit. Suscipit officia fugiat odit quia vel
+                            explicabo vero, aut amet cumque veritatis?</p>
+                        <div>
+                            <span><i class="bi bi-stopwatch"></i>13m | Sara </span>
+                            <span class="float-end"><i class="bi bi-chat"></i> 52</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4" data-aos="fade-left">
+                <div class="card bg-dark text-white">
+                    <div class="card-header">
+                        <img src="images/19.jpg" alt="">
+                    </div>
+                    <div class="card-body">
+                        <h6 class="text-warning">BLOG CATEGORY THREE</h6>
+                        <h5>For ABS People</h5>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequuntur rerum fuga expedita
+                            repudiandae eius quis illum, architecto fugit. Suscipit officia fugiat odit quia vel
+                            explicabo vero, aut amet cumque veritatis?</p>
+                        <div>
+                            <span><i class="bi bi-stopwatch"></i>13m | Sara </span>
+                            <span class="float-end"><i class="bi bi-chat"></i> 52</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="container p-5">
+        <div class="sub-heading" data-aos="fade-right">FREQUENTLY ASK QUESTION</div>
+        <div class="main-heading" data-aos="fade-left">FAQ</div>
+        <div class="heading-line" data-aos="fade-right"></div>
+
+
+        <div class="accordion" id="accordionExample" data-aos="zoom-in">
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                        Lorem ipsum dolor sit amet.
+                    </button>
+                </h2>
+                <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+                    <div class="accordion-body">
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate, corporis aut? Libero
+                            temporibus sequi, tenetur consectetur delectus assumenda similique placeat optio
+                            voluptatibus velit iste, quaerat quae consequuntur nulla! Dignissimos, vero?</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                        Lorem ipsum dolor sit amet.
+                    </button>
+                </h2>
+                <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                    <div class="accordion-body">
+                        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Deleniti velit quasi asperiores
+                            ratione iusto reiciendis pariatur obcaecati, maiores officia error vitae, animi accusantium
+                            saepe eligendi eos, eius neque iste vel!</p>
+                        >
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                        Lorem ipsum dolor sit amet.
+                    </button>
+                </h2>
+                <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                    <div class="accordion-body">
+                        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Deleniti velit quasi asperiores
+                            ratione iusto reiciendis pariatur obcaecati, maiores officia error vitae, animi accusantium
+                            saepe eligendi eos, eius neque iste vel!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <section id="contact" class="container-fluid">
+        <div class="sub-heading" data-aos="fade-right">CONTACT US</div>
+        <div class="main-heading" data-aos="fade-left">+95 188 97</div>
+        <div class="heading-line" data-aos="fade-right"></div>
+        <a href="" class="btn btn-danger" data-aos="fade-left">CALL US NOW</a>
+    </section>
+
+    <footer id="footer" class="container-fluid bg-dark text-light p-5">
+        <div class="row g-5">
+            <div class="col-md-4">
+                <div class="sub-heading">GYM & FITNESS</div>
+                <div class="heading-line"></div>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Accusamus impedit consectetur quis delectus
+                    maiores ex ullam repudiandae voluptas hic, aliquid quidem expedita ratione necessitatibus. Delectus
+                    repellendus fuga impedit corporis nihil?</p>
+                    <div>
+                        <a href="" class="btn btn-outline-danger text-white mx-1"><i class="bi bi-facebook"></i></a>
+                        <a href="" class="btn btn-outline-danger text-white mx-1"><i class="bi bi-twitter"></i></a>
+                        <a href="" class="btn btn-outline-danger text-white mx-1"><i class="bi bi-youtube"></i></a>
+                        <a href="" class="btn btn-outline-danger text-white mx-1"><i class="bi bi-instagram"></i></a>
+                    </div>
+            </div>
+            <div class="col-md-4">
+                <div class="sub-heading">QUICK CONTACT</div>
+                <div class="heading-line"></div>
+                <ul>
+                    <li><i class="bi bi-geo-alt-fill text-danger"></i> No.123, Hlaing St, Yangon, Burma</li>
+                    <li><i class="bi bi-telephone-fill text-danger"></i> +95 123 45</li>
+                    <li><i class="bi bi-envelope-fill text-danger"></i> gymfitness@gmail.com</li>
+                    <li><i class="bi bi-globe2 text-danger"></i><a href=""> www.gymfitness.com</a></li>
+                </ul>
+            </div>
+            <div class="col-md-4">
+                <div class="sub-heading">SEND US MESSAGE</div>
+                <div class="heading-line"></div>
+                <form action="">
+                    <div class="mb-3">
+                        <input type="text" class="form-control border border-danger" placeholder="Your Email">
+                    </div>
+                    <div class="mb-3">    
+                        <textarea name="" id="" class="form-control border border-danger" rows="5" placeholder="Your Message"></textarea>
+                    </div>
+                    <button class="btn btn-danger"><i class="bi bi-send-fill"></i> Send</button>
+                </form>
+            </div>
+        </div>
+    </footer>
+
+    <section id="copyright" class="container-fluid bg-dark text-light text-center p-5">
+        <p>&copy;Copyright & all right reserved by Hornbill-tech.</p>
+    </section>
+
+    <a href="#header" class="up-arrow text-light"><i class="bi bi-arrow-up"></i></a>
+
+    <section id="sign-in-up">
+        <div class="offcanvas offcanvas-end" id="loginOffcanvas" data-bs-scroll="true">
+            <div class="offcanvas-header">
+                <button class="btn btn-close text-reset" data-bs-dismiss="offcanvas"></button>
+            </div>
+            <div class="offcanvas-body">
+                <div class="sub-heading text-danger">LOGIN FORM</div>
+                <div class="heading-line"></div>
+                <form action="">
+                    <div class="mb-3">
+                        <label for="">Email</label>
+                        <input type="text" class="form-control border border-danger">
+                    </div>
+                    <div class="mb-3">
+                        <label for="">Password</label>
+                        <input type="text" class="form-control border border-danger">
+                    </div>
+                    <button class="btn btn-danger float-end"><i class="bi bi-send-fill"></i> Sign In</button>
+                </form>
+            </div>
+        </div>
+    
+        <div class="offcanvas offcanvas-end" id="registerOffcanvas" data-bs-scroll="true">
+            <div class="offcanvas-header">
+                <button class="btn btn-close text-reset" data-bs-dismiss="offcanvas"></button>
+            </div>
+            <div class="offcanvas-body">
+                <div class="sub-heading text-danger">REGISTRATION FORM</div>
+                <div class="heading-line"></div>
+                <form action="">
+                    <div class="mb-3">
+                        <label for="">Name</label>
+                        <input type="text" class="form-control border border-danger">
+                    </div>
+                    <div class="mb-3">
+                        <label for="">Email</label>
+                        <input type="text" class="form-control border border-danger">
+                    </div>
+                    <div class="mb-3">
+                        <label for="">Password</label>
+                        <input type="text" class="form-control border border-danger">
+                    </div>
+                    <div class="mb-3">
+                        <label for="">Confirm Password</label>
+                        <input type="text" class="form-control border border-danger">
+                    </div>
+                    <button class="btn btn-danger float-end"><i class="bi bi-send-fill"></i> Sign Up</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+
+        <!-- AOS  -->
+        <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+        <script>
+            AOS.init();
+          </script>
+</body>
+
+</html>
